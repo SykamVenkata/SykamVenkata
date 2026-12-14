@@ -17,6 +17,9 @@ Currently building: Duckomo™, an open source real time data project around a l
 3. **Grouping approach using Strength of Device Synergy (GASDS) in WSN**  
    IEEE ICISS 2017 · [IEEE Xplore](https://ieeexplore.ieee.org/document/8389395/)
 
+4. **Omnipresence of Cluster Analysis for Optimal Solutions**  
+   IJISRT, Vol. 2, Issue 10, October 2017 · [IJISRT](https://ijisrt.com/omnipresence-of-cluster-analysis-for-optimal-solutions)
+
 ## Thesis
 
 **ABCD4**: real time driver drowsiness and lane deviation detection (M.S. Computer Science, Texas A&M University Kingsville, 2024) · [Code](https://github.com/SykamVenkata/ABCD4_DriverAssistanceSystem)
